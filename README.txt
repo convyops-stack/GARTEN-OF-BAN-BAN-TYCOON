@@ -1,12 +1,10 @@
-GARTEN OF BAN BAN TYCOON — V1.1
-Activities & Expansion — unofficial fan game
+GOBBT — V1.2 MOBILE & FULLSCREEN UPDATE
+Unofficial Garten of Ban Ban tycoon fan game.
 
-PLAY: extract the ZIP and open index.html, or run npm start and visit http://localhost:3000.
-UPDATE YOUR WEBSITE: replace index.html, style.css, game.js, server.js and package.json in your existing Ban Ban Tycoon GitHub repository. Commit and deploy the latest commit on Render. Keep CricDraft separate.
+Install: upload all files in this ZIP to your Ban Ban Tycoon GitHub repository, commit and deploy on Render. Use Node, npm install, npm start. For a new Render web service, choose the name gobbt. The requested gobbt.onrender.com address depends on Render availability. Check the actual service URL in the dashboard; renaming an existing service may not change its existing address. Do not delete your existing service or CricDraft to rename it.
 
-CONTROLS: WASD/arrows to move; select rooms on the map or directory to buy them and upgrade generators; E (or Interact) on a circle to start an activity. Click floor tabs to explore the three floors. Locked rooms cannot be entered.
-CLASSROOM: unlock Banbaleena's Classroom, stand on the yellow circle, press E, answer a math question. Correct answers pay $35 initially, rising with correct answers. Incorrect answers pay nothing. Questions get harder and there is a short cooldown.
-GYM: unlock Jumbo Josh's Gym, stand on the green circle, press E and finish a 3.5-second workout. Earn $55 initially, more with gym upgrades. Short cooldown after exercise.
-PROGRESSION: 18 rooms, increasingly expensive unlocks and upgrades, 20 generator levels per room. No free collect-supplies button. Buy the first generator for $50 to start passive income. Existing five-room saves migrate when using the same website/browser.
+Controls: hold touch arrows or WASD/arrow keys. Tap a room or Build / Shop to unlock/upgrade. Walk onto an activity circle, tap Interact (or E), answer questions or finish workouts. All menus, shop, floors and quiz live inside the game. Rotate sideways for a larger map. Full screen button requests browser fullscreen; if unavailable, an in-game help panel explains Safari Share > Add to Home Screen > Open as Web App (if available). Open the installed icon for standalone play.
 
-TESTING: Node economy and save migration tests passed. Chromium inline-page tests with mock local storage passed for movement, quiz rewards, timed workouts, floor navigation and save writes. Direct localhost browser navigation was restricted; deployment and persistent browser storage were not live-tested.
+Same 18 rooms, cash economy and activities as V1.1. Saves are stored on the current browser and website origin. Same URL keeps compatible saves; a different URL or installed web app may have separate storage. No accounts/cloud sync. Do not reset the old site if you want to retain its save.
+
+Local play: npm start then visit http://localhost:3000. Basic game also opens via index.html; app installation requires hosting.
